@@ -27,5 +27,7 @@ curl -X POST http://localhost:8083/connectors -H "Content-Type: application/json
 ```
 org.apache.spark:spark-sql-kafka-0-10_2.12:3.0.1
 io.delta:delta-core_2.12:0.7.0
+mysql-connector-java-5.1.48.jar
+mysql-connector-java-5.1.48-bin.jar
 ```
 
