@@ -18,4 +18,14 @@ curl -X POST http://localhost:8083/connectors -H "Content-Type: application/json
 ```
 
 
+
 ![List_bulk_load_topics](https://github.com/NiravLangaliya/KafkaSpark/blob/main/List_bulk_load_topics.png)
+
+
+**JAR Files:** 
+
+```
+org.apache.spark:spark-sql-kafka-0-10_2.12:3.0.1
+io.delta:delta-core_2.12:0.7.0
+```
+
