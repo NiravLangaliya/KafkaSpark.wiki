@@ -17,6 +17,8 @@ curl -X POST http://localhost:8083/connectors -H "Content-Type: application/json
       }'
 ```
 
+https://docs.databricks.com/spark/latest/structured-streaming/avro-dataframe.html
+
 
 
 ![List_bulk_load_topics](https://github.com/NiravLangaliya/KafkaSpark/blob/main/List_bulk_load_topics.png)
