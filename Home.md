@@ -17,6 +17,8 @@ curl -X POST http://localhost:8083/connectors -H "Content-Type: application/json
       }'
 ```
 
+https://eugeneyan.com/writing/data-discovery-platforms/#questions-we-ask-in-the-data-discovery-process
+
 https://docs.databricks.com/spark/latest/structured-streaming/avro-dataframe.html
 
 
