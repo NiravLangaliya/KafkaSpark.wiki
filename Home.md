@@ -17,6 +17,12 @@ curl -X POST http://localhost:8083/connectors -H "Content-Type: application/json
       }'
 ```
 
+    create(b:Badge {key:'pii', category:'table_status'}) return b
+
+    match(b:Badge), (t:Table) where b.key='pii' and t.key='mysql://def.demo/emp' create (b)-[r1:BADGE_FOR]->(t)-[r2:HAS_BADGE]->(b) return b,t
+
+    match(b:Badge), (t:Column) where b.key='pii' and t.key='mysql://def.demo/emp/ename' create (b)-[r1:BADGE_FOR]->(t)-[r2:HAS_BADGE]->(b) return b,t
+
 https://eugeneyan.com/writing/data-discovery-platforms/#questions-we-ask-in-the-data-discovery-process
 
 https://docs.databricks.com/spark/latest/structured-streaming/avro-dataframe.html
