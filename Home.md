@@ -42,3 +42,19 @@ mysql-connector-java-5.1.48-bin.jar
 pyspark --class "org.myspark.KafkaStream" --packages org.apache.spark:spark-sql-kafka-0-10_2.12:3.0.1,io.delta:delta-core_2.12:0.7.0
 ```
 
+
+export FLASK_APP_MODULE_NAME=flaskoidc
+export FLASK_APP_CLASS_NAME=FlaskOIDC
+export FRONTEND_SVC_CONFIG_MODULE_CLASS='amundsen_application.oidc_config.OidcConfig'
+export APP_WRAPPER=flaskoidc
+export APP_WRAPPER_CLASS=FlaskOIDC
+export SQLALCHEMY_DATABASE_URI='sqlite:///sessions.db'
+export SESSION_TYPE='sqlite:///sessions.db'
+export FLASK_OIDC_SECRET_KEY='base-flask-oidc-secret-key'
+# Comma separated string of URLs which should be exposed without authentication, else all request will be authenticated.
+export FLASK_OIDC_WHITELISTED_ENDPOINTS="status,healthcheck,health"
+export FLASK_OIDC_LOG_DATE_FORMAT='%Y-%m-%dT%H:%M:%S%z'
+export FLASK_OIDC_LOG_LEVEL='INFO'
+export OIDC_CLIENT_SECRETS='./client_secrets.json'
+export OVERWRITE_REDIRECT_URI=False
+export OIDC_CALLBACK_ROUTE='/oidc_callback' 
