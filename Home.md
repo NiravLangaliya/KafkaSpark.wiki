@@ -62,3 +62,4 @@ export FLASK_APP_MODULE_NAME=flaskoidc`
 `and also added get_access_headers and get_auth_`
 ```
 
+https://docs.google.com/document/d/1FPa9AK_ILINL399ykm-X6e6EOqXQ7bvgbevV3Ip-K-U/edit#heading=h.pk0xn3o67x63
