@@ -23,6 +23,15 @@ curl -X POST http://localhost:8083/connectors -H "Content-Type: application/json
 
     match(b:Badge), (t:Column) where b.key='pii' and t.key='mysql://def.demo/emp/ename' create (b)-[r1:BADGE_FOR]->(t)-[r2:HAS_BADGE]->(b) return b,t
 
+
+create(t:Table {name:'consumer',key:'', is_view:false}) return t;
+
+match(b:Table), (t:Table) where b.key='' and t.key='' create (b)-[r1:UPSTREAM]->(t)-[r2:DOWNSTREAM]->(b) return b,t
+
+
+MATCH (down_parent:Table)<-[downstream_len:DOWNSTREAM*..3]-(child:Table {key:''})-[upstream_len:UPSTREAM*..1]->(up_parent:Table)
+RETURN {node:child,upstream_entities:collect(distinct{level:LENGTH(upstream_len),key:up_parent.key}),downstream_entities:collect(distinct{level:LENGTH(downstream_len),key:down_parent.key})}
+
 https://eugeneyan.com/writing/data-discovery-platforms/#questions-we-ask-in-the-data-discovery-process
 
 https://docs.databricks.com/spark/latest/structured-streaming/avro-dataframe.html
